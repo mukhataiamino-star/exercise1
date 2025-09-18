@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">Feedback Form</div>
+
+    <div class="navbar">
+        <a href="index.html">Layout</a>
+        <a href="tribute.html">Tribute</a>
+        <a href="table.html">Table</a>
+        <a href="form.html">Form</a>
+    </div>
+
+    <div class="content">
+        <form id="feedback-form">
+            <label for="name"><b>Name:</b></label><br>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="email"><b>Email:</b></label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="role"><b>Role:</b></label><br>
+            <select id="role" name="role">
+                <option>Student</option>
+                <option>Teacher</option>
+                <option>Other</option>
+            </select><br><br>
+
+            <b>Do you like this website?</b><br>
+            <input type="radio" name="like" value="yes"> Yes
+            <input type="radio" name="like" value="no"> No<br><br>
+
+            <label for="comments"><b>Comments:</b></label><br>
+            <textarea id="comments" name="comments"></textarea><br><br>
+
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </div>
+
+    <div class="footer"> 2025 Feedback Page</div>
+</body>
+</html>
