@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task3: Table and Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">Task3: Table and Form</div>
+
+    <div class="navbar">
+        <a href="index.html">Task1</a>
+        <a href="tribute.html">Task2</a>
+        <a href="table.html">Task3</a>
+        <a href="form.html">Task4</a>
+    </div>
+
+    <div class="content">
+        <h1 id="table-title">Grades Table</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Subject</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sabina</td>
+                    <td>Math</td>
+                    <td>A</td>
+                </tr>
+                <tr class="highlight-row">
+                    <td>Amina</td>
+                    <td>Science</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                    <td>Aiym</td>
+                    <td>History</td>
+                    <td>C</td>
+                </tr>
+                <tr>
+                    <td>Indira</td>
+                    <td>English</td>
+                    <td>A</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Feedback Form</h2>
+        <form id="feedback-form">
+            <label for="name"><b>Name:</b></label><br>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="email"><b>Email:</b></label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="role"><b>Role:</b></label><br>
+            <select id="role" name="role">
+                <option>Student</option>
+                <option>Teacher</option>
+                <option>Other</option>
+            </select><br><br>
+
+            <b>Do you like this website?</b><br>
+            <input type="radio" name="like" value="yes"> Yes
+            <input type="radio" name="like" value="no"> No<br><br>
+
+            <label for="comments"><b>Comments:</b></label><br>
+            <textarea id="comments" name="comments"></textarea><br><br>
+
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </div>
+
+    <div class="footer">2025 Task3 Page</div>
+</body>
+</html>
